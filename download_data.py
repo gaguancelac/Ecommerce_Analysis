@@ -1,7 +1,7 @@
 import urllib.request
 import os
 
-base_url = "https://raw.githubusercontent.com/rodrigo-mf/olist-ecommerce/master/data/"
+base_url = "https://raw.githubusercontent.com/Ganesh7699/Brazilian-E-Commerce-OList/main/"
 
 files = [
     "olist_orders_dataset.csv",
@@ -11,7 +11,6 @@ files = [
     "olist_customers_dataset.csv",
     "olist_products_dataset.csv",
     "olist_sellers_dataset.csv",
-    "olist_geolocation_dataset.csv",
     "product_category_name_translation.csv",
 ]
 
@@ -23,7 +22,7 @@ for f in files:
     print(f"Downloading {f} ...")
     try:
         urllib.request.urlretrieve(url, dest)
-        print(f"  saved to {dest}")
+        print(f"  saved.")
     except Exception as e:
         print(f"  FAILED: {e}")
 
